@@ -1,6 +1,6 @@
 # How a Player’s Guess Is Assessed for Accuracy
 
-## Criteria
+## Feedback data provided to the player
 * CorrectPositions: the count of numbers that are exactly right and in the right place.
 * CorrectNumbers: the count of numbers that are right somewhere Secret Combination regardless of place.
 
