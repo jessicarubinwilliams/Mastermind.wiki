@@ -44,11 +44,11 @@ CorrectPositions
 Index 0 matches and index 1 matches so CorrectPositions is 2
 
 Number counts  
-Secret counts 0 to 1  1 to 1  3 to 1  5 to 1  
-Guess counts  0 to 1  1 to 1  5 to 1  6 to 1
+Secret counts 0:1,  1:1,  3:1,  5:1  
+Guess counts  0:1,  1:1,  5:1,  6:1
 
 Shared amount per number  
-Zero shares 1  one shares 1  three shares 0  five shares 1  six shares 0  
+Zero shares 1,  one shares 1,  three shares 0,  five shares 1,  six shares 0  
 CorrectNumbers is 3
 
 **Example B with duplicates**     
@@ -59,21 +59,21 @@ CorrectPositions
 Index 0 matches and index 2 matches so CorrectPositions is 2     
 
 Number counts  
-Secret counts 1 to 2  2 to 1  3 to 1  
-Guess counts  1 to 1  2 to 2  4 to 1
+Secret counts 1:2,  2:1,  3:1  
+Guess counts  1:1,  2:2,  4:1
 
 Shared amount per number  
-One shares 1  two shares 1  three shares 0  four shares 0  
+One shares 1,  two shares 1,  three shares 0,  four shares 0  
 CorrectNumbers is 2     
 
 **Example C why unique sets are not enough**     
 
-If you only looked at unique numbers you would miss duplicates     
+If you only looked at unique numbers you would miss duplicates.     
 Secret 1 1 0 0     
 Guess 1 0 1 1     
 
-Unique sets in common are 0 and 1 which looks like 2 but that is wrong  
-Counts show secret 1 to 2 and 0 to 2  guess 1 to 3 and 0 to 1  
+Unique sets in common are 0 and 1 which looks like 2 but that is wrong.  
+Counts show secret 1:2 and 0:2  guess 1:3 and 0:1  
 Shared amount is ones share 2 and zeros share 1  
 CorrectNumbers is 3     
 
