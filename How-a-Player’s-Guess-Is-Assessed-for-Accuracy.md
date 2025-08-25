@@ -1,7 +1,8 @@
 # How a Player’s Guess Is Assessed for Accuracy
 
-* CorrectPositions which is the count of numbers that are exactly right and in the right place.
-* CorrectNumbers which is the count of numbers that are right somewhere Secret Combination regardless of place.
+## Criteria
+* CorrectPositions: the count of numbers that are exactly right and in the right place.
+* CorrectNumbers: the count of numbers that are right somewhere Secret Combination regardless of place.
 
 Which specific numbers were right is not revealed. Only the counts are returned.
 
