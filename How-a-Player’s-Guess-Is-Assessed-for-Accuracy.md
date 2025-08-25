@@ -51,9 +51,9 @@ Shared amount per number
 Zero shares 1  one shares 1  three shares 0  five shares 1  six shares 0  
 CorrectNumbers is 3
 
-**Example B with duplicates**
-Secret 1 1 2 3
-Guess 1 2 2 4
+**Example B with duplicates**     
+Secret 1 1 2 3     
+Guess 1 2 2 4     
 
 CorrectPositions  
 Index 0 matches and index 2 matches so CorrectPositions is 2     
