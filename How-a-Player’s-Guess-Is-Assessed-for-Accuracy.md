@@ -36,9 +36,9 @@ The sum of these shared amounts across all numbers is CorrectNumbers.
 
 ## Examples
 
-**Example A no duplicates**
-Secret 0 1 3 5
-Guess 0 1 5 6
+**Example A no duplicates**     
+Secret 0 1 3 5     
+Guess 0 1 5 6     
 
 CorrectPositions  
 Index 0 matches and index 1 matches so CorrectPositions is 2
@@ -56,7 +56,7 @@ Secret 1 1 2 3
 Guess 1 2 2 4
 
 CorrectPositions  
-Index 0 matches and index 2 matches so CorrectPositions is 2
+Index 0 matches and index 2 matches so CorrectPositions is 2     
 
 Number counts  
 Secret counts 1 to 2  2 to 1  3 to 1  
@@ -64,18 +64,18 @@ Guess counts  1 to 1  2 to 2  4 to 1
 
 Shared amount per number  
 One shares 1  two shares 1  three shares 0  four shares 0  
-CorrectNumbers is 2
+CorrectNumbers is 2     
 
-**Example C why unique sets are not enough**
+**Example C why unique sets are not enough**     
 
-If you only looked at unique numbers you would miss duplicates
-Secret 1 1 0 0
-Guess 1 0 1 1
+If you only looked at unique numbers you would miss duplicates     
+Secret 1 1 0 0     
+Guess 1 0 1 1     
 
 Unique sets in common are 0 and 1 which looks like 2 but that is wrong  
 Counts show secret 1 to 2 and 0 to 2  guess 1 to 3 and 0 to 1  
 Shared amount is ones share 2 and zeros share 1  
-CorrectNumbers is 3
+CorrectNumbers is 3     
 
 ## Why this approach
 
