@@ -6,7 +6,7 @@
 
 Which specific numbers were right is not revealed. Only the counts are returned.
 
-## High level overview
+## High level overview of assessment logic
 
 * Compare each place for exact matches.
 * Count how many times each number appears in the secret combination and in the guess.
