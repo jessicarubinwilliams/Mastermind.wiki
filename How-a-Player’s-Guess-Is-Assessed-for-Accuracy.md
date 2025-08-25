@@ -14,11 +14,11 @@ Which specific numbers were right is not revealed. Only the counts are returned.
 
 ## Step by step
 
-### Step 1 Compare same positions
+### 1. Compare same positions
 
 Look at each index. If the number in the guess is the same as the number in the secret combination at that index add one to CorrectPositions.
 
-### Step 2 Count how many times each number appears
+### 2. Count how many times each number appears
 
 Ignore positions. Make a simple count of how many zeros present, how many ones present, and so on.  
 Do this once for the secret combination and once for the guess.
@@ -28,7 +28,7 @@ Do this once for the secret combination and once for the guess.
 * It keeps track of duplicates. If the secret combination has two ones, the count for number one is two.
 * It ignores position on purpose. Position is handled in Step 1.
 
-### Step 3 Add the shared quantity for each number
+### 3. Add the shared quantity for each number
 
 For each number look at the two counts from Step 2 and add only the quantity that appears in both.  
 Said another way, for each number only count what the secret combination and the guess have in common.
